@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prosenjit Sarker - Flutter Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="data:,">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">PS</a>
+            <div class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-buttons">
+                <a href="My CV.pdf" class="cta-button secondary nav-cv-button" download>Download CV</a>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"
+                    aria-controls="nav-links">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <h1 class="hero-name">Prosenjit Sarker</h1>
+                    <h2 class="hero-title">Flutter Developer</h2>
+                    <p class="hero-tagline">Building cross-platform mobile apps with Flutter & Firebase</p>
+                    <div class="hero-buttons">
+                        <a href="My CV.pdf" class="cta-button" target="_blank" rel="noopener noreferrer">View
+                            Resume</a>
+                        <a href="My CV.pdf" class="cta-button secondary" download>Download Resume</a>
+                    </div>
+                    <!-- Social Icons -->
+                    <div class="hero-social-icons">
+                        <a href="https://github.com/Prosenjit-sarker" target="_blank" rel="noopener noreferrer"
+                            class="social-icon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/prosenjit-sarker-83872a293/" target="_blank"
+                            rel="noopener noreferrer" class="social-icon">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <!-- Profile Image -->
+                    <div class="profile-image-container">
+                        <img src="prosenjit.png" alt="Prosenjit " class="profile-image"
+                            onerror="this.style.display='none'">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>
+                    I’m Prosenjit Sarker, a Computer Science and Engineering student with a strong passion for mobile
+                    app development, especially using Flutter. I love turning ideas into smooth, visually appealing, and
+                    user-friendly mobile applications that create real impact.
+                </p>
+                <p>
+                    I have practical experience in Flutter, Firebase integration, and REST APIs, which allows me to
+                    build scalable and functional apps. My focus is always on clean UI, performance, and delivering
+                    meaningful user experiences.
+                </p>
+                <p>
+                    As a continuous learner, I enjoy exploring new technologies and improving my skills every day. My
+                    goal is to grow as a professional mobile app developer and contribute to innovative digital
+                    solutions in the tech industry.
+                </p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>15+</h3>
+                        <p>Projects</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>1.2+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>3+</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1: Crafty_Bay -->
+                <div class="project-card">
+                    <h3 class="project-title">Crafty_Bay</h3>
+                    <div class="project-tags">
+                        <span class="project-tag">E-commerce</span>
+                        <span class="project-tag">Payment</span>
+
+                    </div>
+                    <p class="project-description">Complete e-commerce solution with product listing, cart
+                        functionality, and secure payment integration. Features user authentication and order tracking.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/Prosenjit-sarker/e_commerce" class="project-link" target="_blank"
+                            rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#" class="project-link secondary is-disabled" aria-disabled="true"><i
+                                class="fab fa-google-play"></i> Demo</a>
+                    </div>
+                </div>
+
+                <!-- Project 2: SkyCast -->
+                <div class="project-card">
+                    <h3 class="project-title">Weather App</h3>
+                    <div class="project-tags">
+                        <span class="project-tag">Weather API</span>
+                        <span class="project-tag">Location</span>
+                        <span class="project-tag">UI/UX</span>
+                    </div>
+                    <p class="project-description">Weather forecast app with clean UI for both Android and iOS
+                        platforms. Provides hourly and weekly forecasts with interactive maps.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/Prosenjit-sarker/WeatherApp" class="project-link" target="_blank"
+                            rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#" class="project-link secondary is-disabled" aria-disabled="true"><i
+                                class="fab fa-google-play"></i> Demo</a>
+                    </div>
+                </div>
+
+                <!-- Project 3: Chat Mate -->
+                <div class="project-card">
+                    <h3 class="project-title">Bkash App</h3>
+                    <div class="project-tags">
+                        <span class="project-tag">Flutter</span>
+                        <span class="project-tag">Dummy Data</span>
+                        <span class="project-tag">Clean Ui</span>
+                    </div>
+                    <p class="project-description">Built a bKash-inspired Flutter mobile wallet app using dummy data. It
+                        includes features like balance view, send money, cash-in/cash-out, and transaction history with
+                        a clean and responsive UI. The project helped improve my skills in Flutter UI design and app
+                        flow development.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/Prosenjit-sarker/bkash_app" class="project-link" target="_blank"
+                            rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#" class="project-link secondary is-disabled" aria-disabled="true"><i
+                                class="fab fa-google-play"></i> Demo</a>
+                    </div>
+                </div>
+
+                <!-- Project 4: Health Mate -->
+                <div class="project-card">
+                    <h3 class="project-title">Task Manager</h3>
+                    <div class="project-tags">
+                        <span class="project-tag">Task Management</span>
+                        <span class="project-tag">Local Storage</span>
+                    </div>
+                    <p class="project-description">Built a Task Manager app using Flutter with API integration. It
+                        supports adding, updating, deleting, and viewing tasks with a clean UI and smooth performance.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/Prosenjit-sarker/task_manager" class="project-link" target="_blank"
+                            rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#" class="project-link secondary is-disabled" aria-disabled="true"><i
+                                class="fab fa-google-play"></i> Demo</a>
+                    </div>
+                </div>
+
+                <!-- Project 5: My To-do -->
+                <div class="project-card">
+                    <h3 class="project-title">Llm Based Ai Chatbot</h3>
+                    <div class="project-tags">
+                        <span class="project-tag">Chat Ai</span>
+                        <span class="project-tag">Local Storage</span>
+
+                    </div>
+                    <p class="project-description">Built an AI chatbot application using Flutter with integration of a
+                        free LLM API. The chatbot can respond to user queries in real time, providing a smooth and
+                        interactive conversational experience with a clean UI.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/Prosenjit-sarker/llm_based_ai_chat-bot" class="project-link"
+                            target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#" class="project-link secondary is-disabled" aria-disabled="true"><i
+                                class="fab fa-google-play"></i> Demo</a>
+                    </div>
+                </div>
+
+                <!-- Project 6: Swift Chat AI -->
+                <div class="project-card">
+                    <h3 class="project-title">Recipe Book</h3>
+                    <div class="project-tags">
+                        <span class="project-tag">Food</span>
+                        <span class="project-tag">Recipes</span>
+                        <span class="project-tag">API Integration</span>
+                    </div>
+                    <p class="project-description">Built a Recipe Book mobile application using Flutter with a free API
+                        for fetching recipes. The app allows users to browse, search, and view detailed cooking
+                        instructions with ingredients in a clean and user-friendly interface.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/Prosenjit-sarker/recipe_book" class="project-link" target="_blank"
+                            rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#" class="project-link secondary is-disabled" aria-disabled="true"><i
+                                class="fab fa-google-play"></i> Demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category unique-design">
+                    <h3>Frontend (App & UI Development)</h3>
+                    <ul>
+                        <li><i class="fab fa-android"></i> Flutter</li>
+                        <li><i class="fas fa-code"></i> Dart</li>
+                        <li><i class="fas fa-project-diagram"></i> State Management (Provider / GetX / Bloc)</li>
+                        <li><i class="fas fa-pencil-ruler"></i> UI/UX Design</li>
+                        <li><i class="fas fa-mobile-alt"></i> Responsive Design</li>
+                        <li><i class="fas fa-film"></i> Animations & Widgets</li>
+                    </ul>
+                </div>
+                <div class="skill-category unique-design">
+                    <h3>Backend (Server & Data Management)</h3>
+                    <ul>
+                        <li><i class="fas fa-database"></i> Firebase (Auth, Firestore, Storage)</li>
+                        <li><i class="fas fa-exchange-alt"></i> REST APIs</li>
+                        <li><i class="fas fa-cloud"></i> Cloud Functions</li>
+                        <li><i class="fas fa-database"></i> Database Integration</li>
+                        <li><i class="fas fa-plug"></i> API Handling (HTTP / Dio)</li>
+                    </ul>
+                </div>
+                <div class="skill-category unique-design">
+                    <h3>Tools & Others</h3>
+                    <ul>
+                        <li><i class="fab fa-git-alt"></i> Git & GitHub</li>
+                        <li><i class="fas fa-vial"></i> Testing</li>
+                        <li><i class="fas fa-users"></i> Agile Methodology</li>
+                        <li><i class="fas fa-laptop-code"></i> VS Code / Android Studio</li>
+                        <li><i class="fas fa-envelope"></i> Postman (for API testing)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="education-header">
+                        <h3 class="education-title">Bachelor of Computer Science & Engineering</h3>
+                        <div class="education-year">2022 - 2026</div>
+                    </div>
+                    <div class="education-institute">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Daffodil International University</span>
+                    </div>
+                    <p class="education-description">
+                        Currently pursuing degree with focus on software development, algorithms, and mobile application
+                        development.
+                    </p>
+                </div>
+                <div class="education-card">
+                    <div class="education-header">
+                        <h3 class="education-title">Higher Secondary Certificate</h3>
+                        <div class="education-year">2018 - 2020</div>
+                    </div>
+                    <div class="education-institute">
+                        <i class="fas fa-school"></i>
+                        <span>Gazipur Metropolitan College</span>
+                    </div>
+                    <p class="education-description">
+                        Science group with major subjects in Physics, Chemistry, Mathematics.
+                    </p>
+                </div>
+                <div class="education-card">
+                    <div class="education-header">
+                        <h3 class="education-title">Secondary School Certificate</h3>
+                        <div class="education-year">2013 - 2018</div>
+                    </div>
+                    <div class="education-institute">
+                        <i class="fas fa-school"></i>
+                        <span>G.K. Adarsha High School</span>
+                    </div>
+                    <p class="education-description">
+                        Completed with distinction in science and mathematics.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p>Feel free to reach out if you're looking for a Flutter developer, have a question, or just want to
+                    connect.</p>
+                <div class="contact-boxes">
+                    <div class="contact-box">
+                        <div class="contact-box-header">
+                            <i class="fas fa-envelope contact-box-icon"></i>
+                            <h3>Email</h3>
+                        </div>
+                        <div class="contact-box-content">
+                            <a href="mailto:prosenjitsarker.cse@gmail.com">prosenjitsarker.cse@gmail.com</a>
+                        </div>
+                        <div class="contact-box-footer">
+                            <a href="mailto:prosenjitsarker.cse@gmail.com" class="contact-action-button">Send Email</a>
+                        </div>
+                    </div>
+                    <div class="contact-box">
+                        <div class="contact-box-header">
+                            <i class="fas fa-phone contact-box-icon"></i>
+                            <h3>Phone</h3>
+                        </div>
+                        <div class="contact-box-content">
+                            <a href="tel:+8801765299338">+8801309646269</a>
+                        </div>
+                        <div class="contact-box-footer">
+                            <a href="tel:+8801765299338" class="contact-action-button">Call Now</a>
+                        </div>
+                    </div>
+                    <div class="contact-box">
+                        <div class="contact-box-header">
+                            <i class="fab fa-whatsapp contact-box-icon"></i>
+                            <h3>WhatsApp</h3>
+                        </div>
+                        <div class="contact-box-content">
+                            <a href="https://wa.me/8801765299338" target="_blank"
+                                rel="noopener noreferrer">+8801309646269</a>
+                        </div>
+                        <div class="contact-box-footer">
+                            <a href="https://wa.me/8801765299338" target="_blank" rel="noopener noreferrer"
+                                class="contact-action-button">Message</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="mailto:prosenjitsarker.cse@gmail.com" class="social-link"><i class="fas fa-envelope"></i>
+                        Email</a>
+                    <a href="https://github.com/Prosenjit-sarker" target="_blank" rel="noopener noreferrer"
+                        class="social-link"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://www.linkedin.com/in/prosenjit-sarker-83872a293/" target="_blank"
+                        rel="noopener noreferrer" class="social-link"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Prosenjit Sarker. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
